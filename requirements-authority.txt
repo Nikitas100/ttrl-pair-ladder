@@ -1,0 +1,2 @@
+# Required for owner deployment verification, founder grants and encrypted recovery.
+cryptography==50.0.0

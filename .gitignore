@@ -1,0 +1,27 @@
+node_modules/
+data/*.sqlite*
+__pycache__/
+*.pyc
+.env
+.openai/
+
+# Founder authority and client credentials must live outside the repository.
+secrets/
+*.pem
+*.grant
+trust.json
+client-credential*.json
+.upload/
+
+# Encrypted backups and recovery drills belong outside source control.
+*.ttrlbackup
+
+# Owner deployment credentials must never be published.
+*.license
+installation-key*
+
+# Operator authentication files are private.
+operator-account*.json
+
+# Signed owner audit receipts belong in independently controlled storage.
+*.checkpoint
